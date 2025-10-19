@@ -10,7 +10,44 @@ Hi, I'm Shun, a software engineer in Japan.
 
 ### ⚡️ skills
 
-[![languages](https://skillicons.dev/icons?i=bun,ts,js,nodejs,react,nextjs,remix,nestjs,graphql,prisma,ruby,rails,php,laravel,go,sqlite,mysql,postgres,supabase,firebase,docker,vite,vitest,gcp,cloudflare,vercel,figma&perline=9&theme=light)](https://skillicons.dev)
+<a class="block space-y-4" href="https://skillicons.dev">
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=react,nextjs,remix&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=ruby,rails&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=dart,flutter&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=prisma,mysql,postgres,sqlite&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+  <picture style="display: block;">
+    <img
+      src="https://skillicons.dev/icons?i=docker,gcp,cloudflare,&perline=9&theme=light"
+      alt="skills"
+    />
+  </picture>
+</a>
 
 ### 🔧 tools
 [![My Tools](https://skillicons.dev/icons?i=vscode,notion,discord&theme=light)](https://skillicons.dev)
